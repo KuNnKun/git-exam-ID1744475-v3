@@ -5,14 +5,11 @@ This repository is created for the Git practical examination.
 Students must demonstrate their ability to manage version control
 using Git in real-world scenarios.
 
-
 ---
 
-[200~
 ## Project Structure
 The repository initially contains the following files:
-- README.md
-- Notes may be added during development
+- README.md (main documentation)
+- Notes may be added during development (hotfix update)
 
 ---
-
